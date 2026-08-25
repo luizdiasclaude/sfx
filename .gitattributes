@@ -1,0 +1,5 @@
+# Audio is binary: never let Windows autocrlf touch these bytes.
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.flac binary
